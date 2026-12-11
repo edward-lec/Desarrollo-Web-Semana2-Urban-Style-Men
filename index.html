@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -9,82 +10,8 @@
     <!-- Título de la página -->
     <title>Urban Style Men | Moda Masculina</title>
 
-    <!-- Estilos CSS -->
-    <style>
-
-        /* Diseño general de la página */
-        body {
-            font-family: Arial, sans-serif;
-
-            /* Imagen de fondo */
-            background-image:
-                linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-                url("fondo.jfif");
-
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-
-            text-align: center;
-            margin: 0;
-            padding: 50px 20px;
-            min-height: 100vh;
-            box-sizing: border-box;
-        }
-
-        /* Contenedor transparente */
-        .contenedor {
-            background-color: rgba(0, 0, 0, 0.35);
-            max-width: 800px;
-            margin: auto;
-            padding: 30px;
-            border-radius: 12px;
-            border: 1px solid rgba(255, 255, 255, 0.25);
-        }
-
-        /* Título principal */
-        h1 {
-            color: white;
-            font-size: 40px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        /* Subtítulos */
-        h2 {
-            color: white;
-            font-size: 24px;
-        }
-
-        /* Nombre del desarrollador */
-        h3 {
-            color: white;
-            font-size: 18px;
-        }
-
-        /* Párrafos */
-        p {
-            color: white;
-            line-height: 1.7;
-            font-size: 16px;
-        }
-
-        /* Sección de productos */
-        .productos {
-            background-color: rgba(255, 255, 255, 0.12);
-            padding: 20px;
-            border-radius: 10px;
-            margin-top: 25px;
-        }
-
-        /* Pie de página */
-        footer {
-            margin-top: 25px;
-            color: white;
-        }
-
-    </style>
+    <!-- Conexión con el archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
@@ -109,7 +36,7 @@
             para diferentes estilos y ocasiones.
         </p>
 
-        <!-- Productos que ofrece la tienda -->
+        <!-- Sección de productos -->
         <div class="productos">
 
             <h2>Nuestros productos</h2>
@@ -122,7 +49,7 @@
         </div>
 
         <!-- Mensaje de bienvenida -->
-        <p>
+        <p class="bienvenida">
             ¡Bienvenido a Urban Style Men!
             Encuentra tu estilo y viste con personalidad.
         </p>
